@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyApplication1">
+        <!-- Splash (Launcher) -->
+        <activity
+            android:name=".login.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+
+        <!-- Login screen -->
+        <activity
+            android:name=".login.UserOtpLoginActivity"
+            android:exported="false" />
+
+        <!-- Signup screen -->
+        <activity
+            android:name=".login.OtpVerifyActivity"
+            android:exported="false" />
+
+        <!-- Admin dashboard -->
+        <activity
+            android:name=".login.AdminLoginActivity"
+            android:exported="false" />
+
+        <!-- User home screen -->
+        <activity
+            android:name=".user.UserHomeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AdminDashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".login.LoginSelectionActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>

@@ -1,0 +1,58 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF3E0">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbarUser"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#2E7D32"
+        android:title="Admin Home"
+        android:titleTextColor="#FFFFFF" />
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:id="@+id/textViewAdmin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Admin Dashboard"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#E65100" />
+        <Button
+            android:id="@+id/btnTrackOrders"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Track Orders"
+            android:backgroundTint="#2E7D32"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Button 2: Issue with Order -->
+        <Button
+            android:id="@+id/btnIssueOrder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Issue with Order"
+            android:backgroundTint="#EF6C00"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Button 3: Add Items -->
+        <Button
+            android:id="@+id/btnAddItems"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Items"
+            android:backgroundTint="#0288D1"
+            android:textColor="#FFFFFF"/>
+    </LinearLayout>
+
+</LinearLayout>
